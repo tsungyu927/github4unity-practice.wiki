@@ -1,4 +1,3 @@
-
 # **How To Use - 使用方法**
 
 **_請按照順序往下進行，如果已經完成可以直接跳過_** <br/>
@@ -32,3 +31,4 @@
   + 下載[**GithubForUnity**](https://github.com/github-for-unity/Unity/releases)，選擇 `.unitypackage`下載，之後開啟Unity專案後，雙擊這個檔案來import進專案中
 
 > ## **Git 基礎**
+  + **請參考另一篇 [Wiki(Git基礎)](https://github.com/tsungyu927/github4unity-practice/wiki/Git基礎)**
